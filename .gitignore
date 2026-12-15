@@ -1,0 +1,13 @@
+# laurabauer-stack local ignores (099fa7)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+.mypy_cache/
+*.log

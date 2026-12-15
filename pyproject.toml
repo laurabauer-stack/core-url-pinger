@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-url-pinger"
+version = "0.1.8"
+description = "Lightweight Python CLI utility (099fa7) for url pinger with clean stdout formatting."
+authors = [{ name = "laurabauer-stack" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+url-pinger = "url_pinger.cli:main"
